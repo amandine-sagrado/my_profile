@@ -1,0 +1,92 @@
+body {
+	background-color: #f7f7f7;  
+	color: #454545;
+  font-family: "Roboto", sans-serif;
+    font-size: 17px;
+  }
+
+  h1 {
+    color: #ff69B4;
+  	font-family: "Limelight", sans-serif;
+    font-weight:800;
+    letter-spacing: 5px;
+    font-size: 20px;
+  }
+
+h2 {
+    color: #45D09E; 
+}
+
+a {
+    text-decoration: none;
+    color:#45D09E;
+}
+a:hover {
+    color:#ff69B4;
+    text-decoration: yes;
+    width: 100px;
+}
+
+
+.container {
+    width: 700px;
+    margin: 0 auto; 
+}
+@media (max-width: 750px) {
+    .container {
+        width: 400px;
+    }
+}
+
+@media (max-width: 500px) {
+    .container {
+        width: 400px;
+    }
+}
+
+.card-white {
+    padding: 70px;
+    margin: 50px;
+    background-color: white;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0,0.2);
+    border-radius: 9999px;
+    margin: 20px 0px;
+    text-align: center;
+}
+
+.list-inline{
+    List-style: none;
+    padding-left: 0px;
+}
+.list-inline li{
+    display:inline;
+    padding: 10px;
+}
+.list-line i{
+    font-size: 50px;
+    color: gold;
+}
+li{
+    display: inline;
+    padding: 10px;
+    font-size: 50px;
+    color: blue;
+
+}
+
+    .btn.green{
+        background-color: #BFEFFF;
+        color: blue;
+        padding: 30px 45px;
+        border-radius:50px;
+        width: 50px;
+
+    }
+    .btn-green hover{
+        background-color : gold;
+        color: lightblue;
+
+    }
+    #introduction p {
+        margin-bottom: 40px;
+    }
